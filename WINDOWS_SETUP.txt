@@ -1,0 +1,14 @@
+MEER ALI PREMIUM PORTFOLIO
+
+1. Install Node.js 20+ (LTS recommended).
+2. Extract this ZIP. Open the extracted project folder in VS Code.
+3. Open a terminal in the project folder and run:
+   npm ci
+   npm run dev
+4. Open the localhost link shown in the terminal.
+
+Production: npm run build
+Preview production: npm run preview
+
+The prebuilt dist folder is included for static hosting.
+The contact form opens the visitor's email app; no backend service is configured.
